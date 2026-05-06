@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Atividade 03 </title>
+</head>
+<body>
+    <script>
+      
+        let total = 0;
+        let quantidade = 0;
+        let número =1;
+       
+        while ( número !== 0){
+            número = parseInt(prompt("Digite um número(0 para encerrar.):"));
+            if(número !== 0){
+                    total += número
+                    quantidade++
+            } 
+        
+        }
+             
+        if (quantidade !== 0){
+            const média = total / quantidade;
+            alert(`A média dos valores é ${média.toFixed(2)}`)
+        
+             } else {
+                
+                alert("Nenhum valor foi digitado.")
+             
+            }
+
+    </script>
+</body>
+</html>

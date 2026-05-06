@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EXEMPLO 03-While</title>
+    <link rel="icon" href="favicon.png" />
+  </head>
+  <body>
+    <script>
+      let claudia = 0;
+      let carlos = 0;
+      let rocha = 0;
+      let nulo = 0;
+      let branco = 0;
+      let quantidade = 0;
+      let candidato = parseInt(
+        prompt(
+          "DIGITE O NUMERO DO CANDIDATO OU 0 PRA SAIR \n 1-Claudia Rodrigues \n 2-Carlos Luz \n 3-Neves Rocha \n 4-nulo \n 5-branco ",
+        ),
+      );
+
+      while (candidato !== 0) {
+        // if (quantidade >= 1) {
+        if (candidato == 1) {
+          claudia++;
+          quantidade++;
+        } else if (candidato == 2) {
+          carlos++;
+          quantidade++;
+        } else if (candidato == 3) {
+          rocha++;
+          quantidade++;
+        } else if (candidato == 4) {
+          nulo++;
+          quantidade++;
+        } else if (candidato == 5) {
+          branco++;
+          quantidade++;
+        } else {
+          alert("VOce Digitou um numero invalido e sera descartado 😖❌");
+        }
+        candidato = parseInt(
+          prompt(
+            "DIGITE O NUMERO DO CANDIDATO OU 0 PRA SAIR \n 1-Claudia Rodrigues \n 2-Carlos Luz \n 3-Neves Rocha \n 4-nulo \n 5-branco ",
+          ),
+        );
+      }
+
+      // }
+      let pn = (nulo / quantidade) * 100;
+      let pb = (branco / quantidade) * 100;
+      if (claudia > rocha && claudia > carlos) {
+        alert(
+          `claudia teve ${claudia} votos \n carlos teve ${carlos} votos \n rocha teve ${rocha} votos \n nulo teve ${nulo} votos \n branco teve ${branco} votos \n A porcentagem de votos nulo foi ${pn.toFixed(2)}% \n votos Brancos foi ${pb.toFixed(2)}% \n
+        Caludia foi  elegida 👸`,
+        );
+      } else if (rocha > claudia && rocha > carlos) {
+        alert(
+          `claudia teve ${claudia} votos \n carlos teve ${carlos} votos \n rocha teve ${rocha} votos \n nulo teve ${nulo} votos \n branco teve ${branco} votos \n A porcentagem de votos nulo foi ${pn.toFixed(2)}% \n votos Brancos foi ${pb.toFixed(2)}% \n
+        Rocha foi elegido🤴 `,
+        );
+      } else if (carlos > rocha && carlos > claudia) {
+        alert(
+          `claudia teve ${claudia} votos \n carlos teve ${carlos} votos \n rocha teve ${rocha} votos \n nulo teve ${nulo} votos \n branco teve ${branco} votos \n A porcentagem de votos nulo foi ${pn.toFixed(2)}% \n votos Brancos foi ${pb.toFixed(2)}% \n
+        Carlos foi elegido 🤴`,
+        );
+      } else {
+        alert("Infelizmente ouve empate e tera segundo turno🤴👸");
+      }
+    </script>
+  </body>
+</html>
